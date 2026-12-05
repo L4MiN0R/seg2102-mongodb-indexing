@@ -72,6 +72,7 @@ for name in ["movies_10k", "movies_100k", "movies_1m"]:
         rows.append([name, strat, "INSERT_1doc", "", "", "", idx_mb, build_ms, ins_ms])
         print(name, strat, "insert avg per row", ins_ms, "ms  index size", idx_mb, "MB")
     drop_indexes(t)
+    cur.execute(f"DROP TABLE {t}")
 
 with open("results_postgres.csv", "w", newline="") as f:
     w = csv.writer(f)
