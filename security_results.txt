@@ -1,0 +1,8 @@
+[Integrity] valid document accepted
+[Integrity] rejected invalid document: {'title': 'Bad Rating', 'rating': -3, '_id': ObjectId('6b143bec4a96d5a5a12d9869')}
+[Integrity] rejected invalid document: {'rating': 5.0, '_id': ObjectId('6b143bec4a96d5a5a12d986a')}
+[Integrity] rejected invalid document: {'title': 123, 'rating': 5.0, '_id': ObjectId('6b143bec4a96d5a5a12d986b')}
+[Injection] UNSAFE login with password={'$ne': None} -> LOGGED IN as admin
+[Injection] SAFE login with same attack -> blocked
+[Access] read-only user can SELECT
+[Access] read-only user INSERT blocked: permission denied
