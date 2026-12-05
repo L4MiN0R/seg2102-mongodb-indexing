@@ -1,0 +1,6 @@
+pymongo
+psycopg2-binary
+pandas
+numpy
+matplotlib
+psutil
